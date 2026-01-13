@@ -327,7 +327,6 @@ document.querySelectorAll('.post-button').forEach(button => {
             }
 
             await loadPosts();
-            alert('投稿しました');
         } catch (error) {
             console.error('投稿エラー:', error);
         } finally {
