@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>しゃけ缶日記</title>
+    <meta name="description" content="しゃけ缶についての日記を毎日記録">
+
+    <!-- PWA設定 -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e8dcc8">
+
+    <!-- iOS用設定 -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="しゃけ缶日記">
+    <link rel="apple-touch-icon" href="img/shake_icon.jpg">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <video class="bg-video" autoplay loop muted playsinline>
+        <source src="https://otft.info/link/9tGb99JIGJVTM9Ts.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <img src="img/shake_icon.jpg" alt="しゃけ缶" class="header-icon">
+                <h1>しゃけ缶日記</h1>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="post-form">
+                <h2>今日のしゃけ缶</h2>
+                <div class="links">
+                    <a href="https://x.com/syake_kan_" target="_blank" rel="noopener noreferrer">@syake_kan_</a>
+                    <a href="https://x.com/Syake_kann" target="_blank" rel="noopener noreferrer">@Syake_kann</a>
+                </div>
+                <textarea id="postTextDesktop" placeholder="今日のしゃけ缶について書く..." rows="5"></textarea>
+                <div id="imagePreviewDesktop" class="image-preview"></div>
+                <div class="image-upload">
+                    <label for="imageInputDesktop" class="image-label">画像を選択</label>
+                    <input type="file" id="imageInputDesktop" accept="image/*" class="image-input">
+                    <button class="post-button">投稿</button>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <h2>タイムライン</h2>
+            </div>
+        </main>
+
+        <button class="fab">+</button>
+
+        <div class="modal" id="postModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>今日のしゃけ缶</h2>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="links">
+                    <a href="https://x.com/syake_kan_" target="_blank" rel="noopener noreferrer">@syake_kan_</a>
+                    <a href="https://x.com/Syake_kann" target="_blank" rel="noopener noreferrer">@Syake_kann</a>
+                </div>
+                <textarea id="postText" placeholder="今日のしゃけ缶について書く..." rows="8"></textarea>
+                <div id="imagePreviewMobile" class="image-preview"></div>
+                <div class="image-upload">
+                    <label for="imageInputMobile" class="image-label">画像を選択</label>
+                    <input type="file" id="imageInputMobile" accept="image/*" class="image-input">
+                    <button class="post-button">投稿</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
